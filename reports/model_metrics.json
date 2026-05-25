@@ -1,0 +1,55 @@
+{
+  "model_version": "v1.0",
+  "trained_at": "2026-05-25T20:01:26.147309+00:00",
+  "dataset_rows": 5000,
+  "test_size": 0.2,
+  "target_mape": 0.15,
+  "best_model": "GradientBoostingRegressor",
+  "best_metrics": {
+    "MAE": 1489446.2286676734,
+    "RMSE": 2335975.3865163946,
+    "MAPE": 0.07437535638531778,
+    "R2": 0.9728509210038793
+  },
+  "all_metrics": {
+    "Ridge": {
+      "MAE": 3297635.4925444867,
+      "RMSE": 4896125.505531293,
+      "MAPE": 0.2554810116122534,
+      "R2": 0.8807320759778332
+    },
+    "RandomForestRegressor": {
+      "MAE": 2309285.903274766,
+      "RMSE": 3550619.98656192,
+      "MAPE": 0.11788816984425257,
+      "R2": 0.937276979644662
+    },
+    "GradientBoostingRegressor": {
+      "MAE": 1489446.2286676734,
+      "RMSE": 2335975.3865163946,
+      "MAPE": 0.07437535638531778,
+      "R2": 0.9728509210038793
+    }
+  },
+  "features": [
+    "rooms",
+    "total_area",
+    "living_area",
+    "kitchen_area",
+    "floor",
+    "total_floors",
+    "building_year",
+    "distance_to_metro_min",
+    "distance_to_center_km",
+    "latitude",
+    "longitude",
+    "city",
+    "district",
+    "property_type",
+    "renovation",
+    "has_balcony",
+    "has_elevator"
+  ],
+  "target_achieved": true,
+  "data_note": "Synthetic demonstration dataset; metrics do not represent production quality."
+}
